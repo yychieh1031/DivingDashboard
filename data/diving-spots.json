@@ -42,8 +42,7 @@
           "name": "王小明",
           "nameEn": "Ming Wang",
           "specialty": "水肺 DM／救援",
-          "contact": "coach.demo@example.com",
-          "note": "示範聯絡資料，非真實服務。",
+          "note": "示範資料，非真實服務。",
           "noteEn": "Demo contact only."
         },
         {
@@ -156,7 +155,6 @@
           "name": "陳教練",
           "nameEn": "Coach Chen",
           "specialty": "水肺 DM、海龜導覽",
-          "contact": "coach.chen@example.com",
           "note": "示範資料。",
           "noteEn": "Demo contact."
         }

@@ -6,16 +6,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#09090b" />
     <link rel="apple-touch-icon" href="/DivingDashboard/pwa-192.png" />
-    <meta name="description" content="台灣潛水情報儀表板 — 靜態地圖與潛點資訊" />
-    <title>台灣潛水情報儀表板</title>
+    <meta name="description" content="台灣潛水儀表板 — 潛點地圖、陸地氣象參考與潛安工具" />
+    <title>台灣潛水儀表板</title>
+    <script>
+      (function () {
+        if ("production" !== "production") return;
+        var base = "/DivingDashboard/";
+        var path = location.pathname || "/";
+        var rest = path;
+        if (base !== "/") {
+          var normalBase = base.charAt(base.length - 1) === "/" ? base.slice(0, -1) : base;
+          if (path.indexOf(base) === 0 || path === normalBase || path.indexOf(normalBase + "/") === 0) {
+            var cut = path.indexOf(base) === 0 ? base.length : normalBase.length;
+            var sliced = path.slice(cut);
+            rest = !sliced || sliced === "/" ? "/" : sliced.charAt(0) === "/" ? sliced : "/" + sliced;
+          }
+        }
+        if (rest.length > 1 && rest.charAt(rest.length - 1) === "/") rest = rest.slice(0, -1);
+        if (!rest) rest = "/";
+        if (rest === "/dev" || rest.indexOf("/dev/") === 0) {
+          var home = !base || base === "/" ? "/" : base.charAt(base.length - 1) === "/" ? base : base + "/";
+          location.replace(home);
+        }
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/DivingDashboard/assets/index-BBOhnWxP.js"></script>
-    <link rel="stylesheet" crossorigin href="/DivingDashboard/assets/index-CdYKNpEq.css">
+    <script type="module" crossorigin src="/DivingDashboard/assets/index-Cja0IaPH.js"></script>
+    <link rel="stylesheet" crossorigin href="/DivingDashboard/assets/index-cuHSxqer.css">
   <link rel="manifest" href="/DivingDashboard/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/DivingDashboard/registerSW.js"></script></head>
   <body class="h-dvh overflow-hidden bg-zinc-950 font-sans text-zinc-200 antialiased">
     <div id="app" class="flex h-dvh max-h-dvh min-h-0 flex-col overflow-hidden"></div>

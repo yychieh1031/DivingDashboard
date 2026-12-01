@@ -3,12 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <meta name="theme-color" content="#09090b" />
     <meta
       name="description"
-      content="台灣潛水情報儀表板 — 隱私權政策（靜態前端、無帳號伺服器）"
+      content="台灣潛水儀表板 — 隱私權政策"
     />
-    <title>隱私權政策 · 台灣潛水情報儀表板</title>
+    <title>隱私權政策 · 台灣潛水儀表板</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <style>
       :root {
         --bg: #09090b;
@@ -26,12 +30,12 @@
         margin: 0;
         min-height: 100dvh;
         font-family:
+          "Noto Sans TC",
           ui-sans-serif,
           system-ui,
           -apple-system,
           "Segoe UI",
           Roboto,
-          "Noto Sans TC",
           sans-serif;
         background: var(--bg);
         color: var(--fg);
@@ -129,30 +133,28 @@
       </div>
 
       <h1 id="zh">隱私權政策（繁體中文）</h1>
-      <p class="sub">最後更新：2026-03-31。本頁說明「台灣潛水情報儀表板」網站（以下稱本站）如何處理您的資訊。</p>
+      <p class="sub">最後更新：2026-12-01。本頁說明「台灣潛水儀表板」網站（以下稱本站）如何處理您的資訊。</p>
 
       <h2>1. 資料蒐集與使用</h2>
       <p>
-        本站為<strong>純前端</strong>網頁應用，主要資料來自您瀏覽器載入的<strong>靜態公開檔案</strong>（例如潛點列表
-        JSON）。本站<strong>未建置後端伺服器</strong>以儲存您的個人帳號或潛水紀錄。
+        一般訪客看到的潛點地圖、陸地氣象參考與潛安工具，資料來自瀏覽器載入的<strong>靜態公開檔案</strong>（潛點列表與氣象彙整 JSON）。本站<strong>不建立訪客帳號</strong>，也不保存個人潛水紀錄。
+      </p>
+      <p>
+        營運者可另外部署<strong>選用的後台 API</strong>，只供維護潛點資料。公開頁面不連線到該 API，地圖只讀取靜態檔。
       </p>
       <p>
         若您使用裝置或瀏覽器之<strong>本機儲存</strong>（例如 <code>localStorage</code>），僅用於記住與介面相關的設定（例如地圖顯示模式），資料留在您的裝置上，本站無法遠端讀取。
       </p>
 
-      <h2>2. 示範登入</h2>
-      <p>
-        畫面上之「登入」為<strong>介面示範</strong>，並非連線至真實驗證服務；請勿輸入任何實際密碼或敏感資料。
-      </p>
+      <h2>2. 登入</h2>
+      <p>本站公開頁面不提供帳號登入，也不會要求輸入密碼。</p>
 
       <h2>3. 意見回饋</h2>
-      <p>
-        若您透過表單或電子郵件提供聯絡方式或內容，該等資訊之處理方式依<strong>您所使用之表單／郵件服務提供者</strong>及其設定為準；請於送出前確認第三方服務之隱私條款。
-      </p>
+      <p>本站公開頁面不提供意見回饋表單，也不會把訪客輸入送到任何地方。</p>
 
       <h2>4. 地圖與第三方內容</h2>
       <p>
-        地圖圖磚、字型或外部資源可能由<strong>第三方</strong>提供。當您的瀏覽器向這些服務請求內容時，可能會傳送技術性資訊（例如 IP、User-Agent）。請參考各提供者之隱私政策。
+        平面地圖底圖由 <strong>OpenFreeMap</strong> 提供（<code>fiord</code> 向量樣式）。圖資來自 <strong>OpenMapTiles</strong> 與 <strong>OpenStreetMap</strong>。字型或其他外部資源也可能由第三方提供。當您的瀏覽器向這些服務請求內容時，可能會傳送技術性資訊（例如 IP、User-Agent）。OpenFreeMap 公開服務不使用 API key，也不設定 cookie。請參考各提供者之隱私政策。
       </p>
 
       <h2>5. Cookie 與類似技術</h2>
@@ -164,34 +166,33 @@
       <p>本政策可能隨功能調整而更新；更新後之版本將公告於本頁。</p>
 
       <h2>7. 聯絡</h2>
-      <p>若您對本政策有疑問，請透過站內「意見回饋」或管理員提供之管道聯繫。</p>
+      <p>本頁不公布聯絡信箱，也不透過本站蒐集聯絡資料。</p>
 
       <hr style="border: none; border-top: 1px solid var(--border); margin: 2.5rem 0 1.5rem" />
 
       <h1 id="en">Privacy policy (English)</h1>
-      <p class="sub">Last updated: 2026-03-31. This page describes how the “Taiwan Dive Intelligence Dashboard” site (“the site”) handles information.</p>
+      <p class="sub">Last updated: 2026-12-01. This page describes how the “Taiwan Dive Dashboard” site (“the site”) handles information.</p>
 
       <h2>1. Data collection and use</h2>
       <p>
-        The site is a <strong>client-side</strong> web app. Content is loaded from <strong>static public files</strong> (for example dive-site JSON). There is <strong>no backend operated by this project</strong> to store personal accounts or dive logs.
+        The public map, land-weather reference, and safety tools load <strong>static public files</strong> (dive sites and a weather summary). The site <strong>does not create visitor accounts</strong> and does not store personal dive logs.
+      </p>
+      <p>
+        Operators may run an <strong>optional admin API</strong> used only to maintain dive-site records. Public pages do not connect to that API. The map reads static files only.
       </p>
       <p>
         If your browser uses <strong>local storage</strong> (for example <code>localStorage</code>), it is used for UI-related preferences (such as map mode) and stays on your device; the site cannot read it remotely.
       </p>
 
-      <h2>2. Demo login</h2>
-      <p>
-        Any “login” shown is a <strong>UI demo</strong> and does not connect to a real authentication service. Do not enter real passwords or sensitive data.
-      </p>
+      <h2>2. Sign-in</h2>
+      <p>Public pages do not offer account sign-in and do not ask for a password.</p>
 
       <h2>3. Feedback</h2>
-      <p>
-        If you send contact details or messages via a form or email, processing depends on the <strong>form/email provider</strong> you use. Check their privacy terms before submitting.
-      </p>
+      <p>Public pages do not include a feedback form and do not send anything a visitor types to a server.</p>
 
       <h2>4. Maps and third-party content</h2>
       <p>
-        Map tiles, fonts, or other assets may be provided by <strong>third parties</strong>. Requests from your browser may include technical data (such as IP address, user agent). Refer to each provider’s policy.
+        The flat map uses the <strong>OpenFreeMap</strong> <code>fiord</code> vector style. Map data comes from <strong>OpenMapTiles</strong> and <strong>OpenStreetMap</strong>. Fonts or other assets may also come from third parties. Requests from your browser may include technical data (such as IP address, user agent). The OpenFreeMap public service does not use an API key and does not set cookies. Refer to each provider’s policy.
       </p>
 
       <h2>5. Cookies and similar technologies</h2>
@@ -203,7 +204,7 @@
       <p>This policy may be updated; the current version is posted on this page.</p>
 
       <h2>7. Contact</h2>
-      <p>For questions, use the in-app feedback channel or the contact method provided by the site operator.</p>
+      <p>This page does not publish a contact address and does not collect contact details.</p>
 
       <p class="note">
         <a href="./">← 返回儀表板 / Back to app</a>
