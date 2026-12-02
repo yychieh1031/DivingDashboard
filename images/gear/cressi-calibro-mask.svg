@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" role="img" aria-label="cressi-calibro-mask">
+  <defs>
+    <linearGradient id="bg-cressi-calibro-mask" x1="0" y1="0" x2="320" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061d1f"/>
+      <stop offset="65%" stop-color="#081418"/>
+      <stop offset="100%" stop-color="#070d11"/>
+    </linearGradient>
+    <radialGradient id="g1-cressi-calibro-mask" cx="78%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-cressi-calibro-mask" cx="20%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-cressi-calibro-mask" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="gridMaskGrad-cressi-calibro-mask" cx="50%" cy="50%" r="50%">
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask-cressi-calibro-mask">
+      <rect width="320" height="200" fill="url(#gridMaskGrad-cressi-calibro-mask)"/>
+    </mask>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg-cressi-calibro-mask)"/>
+  <rect width="320" height="200" fill="url(#g1-cressi-calibro-mask)"/>
+  <rect width="320" height="200" fill="url(#g2-cressi-calibro-mask)"/>
+  <rect width="320" height="200" fill="url(#grid-cressi-calibro-mask)" mask="url(#gridMask-cressi-calibro-mask)"/>
+  <g transform="translate(80, 30)">
+    <defs>
+      <linearGradient id="cal-lens" x1="36" y1="42" x2="124" y2="96" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#2dd4bf" stop-opacity="0.28"/>
+        <stop offset="1" stop-color="#042f2e" stop-opacity="0.7"/>
+      </linearGradient>
+    </defs>
+    <!-- Ultra-slim swept strap -->
+    <path d="M26 56 C14 52 14 42 26 40" stroke="#2dd4bf" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+    <path d="M134 56 C146 52 146 42 134 40" stroke="#2dd4bf" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+    <!-- Compact low-volume angular freediving frame -->
+    <path d="M27 52 C28 38 45 34 65 37 C73 38 77 42 80 42 C83 42 87 38 95 37 C115 34 132 38 133 52 C133 65 123 84 107 95 C97 101 89 96 86 87 C85 95 83 102 80 102 C77 102 75 95 74 87 C71 96 63 101 53 95 C37 84 27 65 27 52 Z"
+          fill="#092325" stroke="#5eead4" stroke-width="1.85" stroke-linejoin="round"/>
+    <!-- Left raked teardrop lens (angled downward/inward for sighting dive line) -->
+    <path d="M35 53 C36 44 48 42 63 44 C70 45 73 50 73 59 C73 71 67 87 56 89 C45 86 35 67 35 53 Z"
+          fill="url(#cal-lens)" stroke="#2dd4bf" stroke-width="1.6"/>
+    <!-- Right raked teardrop lens -->
+    <path d="M125 53 C124 44 112 42 97 44 C90 45 87 50 87 59 C87 71 93 87 104 89 C115 86 125 67 125 53 Z"
+          fill="url(#cal-lens)" stroke="#2dd4bf" stroke-width="1.6"/>
+    <!-- Anti-fog internal membrane ridge around compact nose pocket -->
+    <path d="M74 68 C75 81 77 94 80 94 C83 94 85 81 86 68" stroke="#99f6e4" stroke-width="1.45" stroke-linecap="round"/>
+    <path d="M72 62 C75 66 85 66 88 62" stroke="#2dd4bf" stroke-width="1.2" stroke-dasharray="2.5 2" opacity="0.75"/>
+    <!-- Sleek angular lens highlights -->
+    <path d="M43 51 L55 48 M46 61 L55 58" stroke="#ccfbf1" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M105 48 L117 51 M105 58 L114 61" stroke="#ccfbf1" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+    <!-- Integrated flush micro-buckles -->
+    <path d="M23 51 H28 V63 H23 C21.5 63 21.5 51 23 51 Z" fill="#071a1c" stroke="#5eead4" stroke-width="1.4"/>
+    <path d="M137 51 H132 V63 H137 C138.5 63 138.5 51 137 51 Z" fill="#071a1c" stroke="#5eead4" stroke-width="1.4"/>
+  </g>
+</svg>

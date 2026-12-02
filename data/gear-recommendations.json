@@ -9,7 +9,7 @@
     "coachTip": "新面鏡出廠矽膠膜須先除膜再上防霧劑，否則一樣起霧；切勿接觸眼睛。",
     "platform": "蝦皮購物",
     "affiliateUrl": "https://s.shopee.tw/40iYMK9j2Z",
-    "image": "",
+    "image": "images/gear/gear-aid-sea-drops.svg",
     "order": 1
   },
   {
@@ -22,7 +22,7 @@
     "coachTip": "電腦錶嚴禁與潛伴共用；下水前確認氣體模式（空氣／高氧）正確，水肺後勿同日接深度自潛。",
     "platform": "蝦皮購物",
     "affiliateUrl": "https://s.shopee.tw/8fUNuZvdhC",
-    "image": "",
+    "image": "images/gear/atmos-mission3.svg",
     "order": 2
   },
   {
@@ -35,7 +35,7 @@
     "coachTip": "電腦錶屬輔助工具，仍須守保守上升速率與安全餘裕，不可取代行前計畫與潛伴監控。",
     "platform": "蝦皮購物",
     "affiliateUrl": "https://s.shopee.tw/2gDAm2SQh2",
-    "image": "",
+    "image": "images/gear/garmin-descent-g2.svg",
     "order": 3
   },
   {
@@ -48,7 +48,7 @@
     "coachTip": "選帶防漏閥的封閉／半封閉款、長度至少 150cm；下海前先在平靜水域練熟，切忌把線輪綁死手腕以免纏繞。",
     "platform": "蝦皮購物",
     "affiliateUrl": "https://s.shopee.tw/8pno7a8mDm",
-    "image": "",
+    "image": "images/gear/scuba-smb-spool.svg",
     "order": 4
   },
   {
@@ -61,7 +61,7 @@
     "coachTip": "合臉度大於外觀；收到先做乾式吸氣貼合測試（不掛頭帶輕吸氣能貼住不掉），網購前先確認賣家退換規則。",
     "platform": "蝦皮購物",
     "affiliateUrl": "https://s.shopee.tw/9fMv7YHJa5",
-    "image": "",
+    "image": "images/gear/gull-mantis-lv.svg",
     "order": 5
   },
   {
@@ -74,7 +74,7 @@
     "coachTip": "確認具開關鎖定功能防誤觸過熱；下水前檢查 O-ring 乾淨並薄上矽油；夜潛仍須攜帶第二支備用燈。",
     "platform": "蝦皮購物",
     "affiliateUrl": "https://s.shopee.tw/4fyFAQhX7z",
-    "image": "",
+    "image": "images/gear/orcatorch-d710.svg",
     "order": 6
   },
   {
@@ -87,7 +87,7 @@
     "coachTip": "絕不能拿便宜衝浪手腳繩混充！必選鋼絲包覆線體（抗打結）＋不鏽鋼旋轉扣＋緊急快拆，下水前確認單手能順暢滑動。",
     "platform": "蝦皮購物",
     "affiliateUrl": "https://s.shopee.tw/LpG0bbphk",
-    "image": "",
+    "image": "images/gear/freedive-lanyard.svg",
     "order": 7
   },
   {
@@ -100,7 +100,7 @@
     "coachTip": "低容積鏡框貼近眉骨，鼻樑偏高者注意是否壓眉心；乾試時確認雙指能順手捏鼻做 Frenzel 平壓。",
     "platform": "蝦皮購物",
     "affiliateUrl": "https://s.shopee.tw/4LLOm24DxB",
-    "image": "",
+    "image": "images/gear/cressi-calibro-mask.svg",
     "order": 8
   },
   {
@@ -113,7 +113,7 @@
     "coachTip": "務必確認能單手快卸拋鉛；佩戴位置在髖骨上緣而非腹部，避免下潛壓迫橫膈膜影響呼吸與平壓。",
     "platform": "蝦皮購物",
     "affiliateUrl": "https://s.shopee.tw/5qACYsmwlW",
-    "image": "",
+    "image": "images/gear/marseille-weight-belt.svg",
     "order": 9
   },
   {
@@ -128,7 +128,7 @@
     "affiliateUrl": "https://trshbg.com/",
     "isAffiliate": false,
     "editorialBadge": "編輯精選・海外",
-    "image": "",
+    "image": "images/gear/trshbg-hip-bag.svg",
     "order": 10
   }
 ]

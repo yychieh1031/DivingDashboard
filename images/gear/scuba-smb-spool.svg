@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" fill="none" role="img" aria-label="scuba-smb-spool">
+  <defs>
+    <linearGradient id="bg-scuba-smb-spool" x1="0" y1="0" x2="320" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071a2a"/>
+      <stop offset="65%" stop-color="#09131c"/>
+      <stop offset="100%" stop-color="#070d12"/>
+    </linearGradient>
+    <radialGradient id="g1-scuba-smb-spool" cx="78%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-scuba-smb-spool" cx="20%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#0369a1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-scuba-smb-spool" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="gridMaskGrad-scuba-smb-spool" cx="50%" cy="50%" r="50%">
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask-scuba-smb-spool">
+      <rect width="320" height="200" fill="url(#gridMaskGrad-scuba-smb-spool)"/>
+    </mask>
+  </defs>
+  <rect width="320" height="200" fill="url(#bg-scuba-smb-spool)"/>
+  <rect width="320" height="200" fill="url(#g1-scuba-smb-spool)"/>
+  <rect width="320" height="200" fill="url(#g2-scuba-smb-spool)"/>
+  <rect width="320" height="200" fill="url(#grid-scuba-smb-spool)" mask="url(#gridMask-scuba-smb-spool)"/>
+  <g transform="translate(80, 30)">
+    <defs>
+      <linearGradient id="smb-body" x1="42" y1="18" x2="68" y2="120" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#f97316" stop-opacity="0.34"/>
+        <stop offset="1" stop-color="#ea580c" stop-opacity="0.14"/>
+      </linearGradient>
+    </defs>
+    <!-- SMB Tube -->
+    <rect x="44" y="18" width="24" height="96" rx="6" fill="url(#smb-body)" stroke="#fb923c" stroke-width="1.85"/>
+    <path d="M51 18 V13 C51 10.5 61 10.5 61 13 V18" stroke="#fdba74" stroke-width="1.6"/>
+    <circle cx="56" cy="27" r="2.2" fill="#fdba74"/>
+    <rect x="44" y="36" width="24" height="8" fill="#fed7aa" fill-opacity="0.32" stroke="#fdba74" stroke-width="1.2"/>
+    <rect x="44" y="52" width="24" height="6" fill="#fed7aa" fill-opacity="0.22" stroke="#fdba74" stroke-width="1.1"/>
+    <line x1="56" y1="66" x2="56" y2="104" stroke="#fb923c" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.55"/>
+    <path d="M47 114 L50 123 H62 L65 114" stroke="#fb923c" stroke-width="1.6" stroke-linejoin="round"/>
+    <!-- Connecting line -->
+    <path d="M62 121 C76 126 84 114 96 106" stroke="#7dd3fc" stroke-width="1.5" stroke-dasharray="3 2.5" stroke-linecap="round"/>
+    <!-- Finger Spool -->
+    <circle cx="106" cy="86" r="24" fill="#0b2434" stroke="#7dd3fc" stroke-width="1.85"/>
+    <circle cx="106" cy="86" r="18" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.7"/>
+    <circle cx="106" cy="86" r="9.5" fill="#07131b" stroke="#7dd3fc" stroke-width="1.75"/>
+    <circle cx="106" cy="68" r="2" fill="#38bdf8" opacity="0.8"/>
+    <circle cx="106" cy="104" r="2" fill="#38bdf8" opacity="0.8"/>
+    <circle cx="88" cy="86" r="2" fill="#38bdf8" opacity="0.8"/>
+    <circle cx="124" cy="86" r="2" fill="#38bdf8" opacity="0.8"/>
+    <!-- Double-ender clip -->
+    <path d="M98 44 C98 37 114 37 114 44 V53 C114 58 98 58 98 53 V44 Z" stroke="#cbd5e1" stroke-width="1.6"/>
+    <line x1="114" y1="46" x2="110" y2="50" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="106" y1="57" x2="106" y2="62" stroke="#cbd5e1" stroke-width="1.5"/>
+  </g>
+</svg>
