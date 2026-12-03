@@ -1,15 +1,15 @@
 [
   {
-    "id": "gear-aid-sea-drops",
-    "name": "Gear Aid Sea Drops 面鏡除霧劑（37ml）",
+    "id": "mask-defog-spray",
+    "name": "面鏡防霧噴液（30ml）",
     "category": "general",
     "level": "新手必備",
-    "priceRangeTwd": "NT$ 250–350",
-    "summary": "每次下水必備消耗品，單價低、零尺碼門檻，適合新手順手補齊。",
-    "coachTip": "新面鏡出廠矽膠膜須先除膜再上防霧劑，否則一樣起霧；切勿接觸眼睛。",
+    "priceRangeTwd": "NT$ 120–180",
+    "summary": "每次下水必備消耗品，噴霧式方便均勻塗抹、單價親民零尺碼門檻，適合新手順手補齊。",
+    "coachTip": "新面鏡出廠矽膠膜須先除膜再噴防霧液，否則一樣起霧；噴完均勻塗抹後輕沖一次清水或海水再戴，切勿接觸眼睛。",
     "platform": "蝦皮購物",
     "affiliateUrl": "https://s.shopee.tw/40iYMK9j2Z",
-    "image": "images/gear/gear-aid-sea-drops.svg",
+    "image": "images/gear/mask-defog-spray.svg",
     "order": 1
   },
   {
